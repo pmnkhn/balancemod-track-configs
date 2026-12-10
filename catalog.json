@@ -1,0 +1,110 @@
+{
+    "schemaVersion":  1,
+    "tracks":  [
+                   {
+                       "scene":  "Bathurst",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/Bathurst_GP.bm",
+                       "sha256":  "193342EB486E586B7AEAE1A40F2341BCC5F8DDD06854FF0EDADCEB4AB6653860"
+                   },
+                   {
+                       "scene":  "BrandsHatch3154102010",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/BrandsHatch_GP.bm",
+                       "sha256":  "8E209B9F4AF13C41C52E8DB97580827F544E2C6B9FE367D157B42323B82DEC06"
+                   },
+                   {
+                       "scene":  "Cotaa3138322238",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/Cotaa_GP.bm",
+                       "sha256":  "6F60BC72CE1920B94D9367F752216FBC29C06BC60F42CCE816038661AC012F6C"
+                   },
+                   {
+                       "scene":  "GoldCoast3717778096",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/GoldCoast_GP.bm",
+                       "sha256":  "A5665D9989965772F2FD15C49CB0BDE04440908CFAB616076943A715A3D2D437"
+                   },
+                   {
+                       "scene":  "Kyalami3264474711",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/Kyalami_GP.bm",
+                       "sha256":  "CB43F693ACE3EDA9A0A5770A76048B31241E3B2697A93C27E1E1804CCAF9CEBC"
+                   },
+                   {
+                       "scene":  "LagunaSeca3122248920",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/LagunaSeca_GP.bm",
+                       "sha256":  "A2EE9DD88B2BD7C22E18A2EBAA05F3DAB80991BDC9D9D535C088056335E20909"
+                   },
+                   {
+                       "scene":  "LeMans3150479213",
+                       "variant":  "24h-nochic",
+                       "version":  "1.0",
+                       "path":  "track_configs/LeMans_24h-nochic.bm",
+                       "sha256":  "0051B48854AB3131C88877D02724C2849450E700974DAF7C01030F68564F4977"
+                   },
+                   {
+                       "scene":  "LeMans3150479213",
+                       "variant":  "24h",
+                       "version":  "1.0",
+                       "path":  "track_configs/LeMans_24h.bm",
+                       "sha256":  "1D39AD72F311DF7CA29373051F1382D1E3D8BA4FCD7AA0D3674ABFEB5176DF4B"
+                   },
+                   {
+                       "scene":  "Missano3222751171",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/Missano_GP.bm",
+                       "sha256":  "0BAC775713268FDD002A897C800013248033A2CA96F13D66E2B12E60663404FF"
+                   },
+                   {
+                       "scene":  "nordschleife3119184956",
+                       "variant":  "Endurance",
+                       "version":  "1.0",
+                       "path":  "track_configs/nordschleife_Endurance.bm",
+                       "sha256":  "F3199F1688C10CF84E6F462FD1BAF71CE46FAC71CBBCC2F7F4D5EA35C1B05B80"
+                   },
+                   {
+                       "scene":  "nordschleife3119184956",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/nordschleife_GP.bm",
+                       "sha256":  "D706FF3AE2181F824100C9EB135140ED367F90E1C613139D3E4A90981DFA4B5D"
+                   },
+                   {
+                       "scene":  "Redbull3263964526",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/Redbull_GP.bm",
+                       "sha256":  "F370CB9B64759ECB5010C9E57C775D3A8F3D79C7018C2DFF2C8BA4E9EBB547DC"
+                   },
+                   {
+                       "scene":  "SPAA3129408843",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/SPAA_GP.bm",
+                       "sha256":  "014D7208A0942C2A33F3D086AD955C341B202241FF9BA5E6450E9C249EE1FEC4"
+                   },
+                   {
+                       "scene":  "Velonza3121485120",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/Velonza_GP.bm",
+                       "sha256":  "6283E70BDA946294AB2758FF8F87160DB1B1BA6BC6D203A0546AAA643C76610F"
+                   },
+                   {
+                       "scene":  "Zandvort3374008853",
+                       "variant":  "GP",
+                       "version":  "1.0",
+                       "path":  "track_configs/Zandvort_GP.bm",
+                       "sha256":  "D774A7A09C02D4CAF1A9BA0071E0EBF24AADFAD55935097939FB2C9EAAEB43F3"
+                   }
+               ]
+}
