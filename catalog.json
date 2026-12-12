@@ -32,9 +32,9 @@
                    {
                        "scene":  "Kyalami3264474711",
                        "variant":  "GP",
-                       "version":  "1.0",
+                       "version":  "1.1",
                        "path":  "track_configs/Kyalami_GP.bm",
-                       "sha256":  "CB43F693ACE3EDA9A0A5770A76048B31241E3B2697A93C27E1E1804CCAF9CEBC"
+                       "sha256":  "6BC828C7C687EA4793DD384865FAF718D4BC473D94DAEA21D7BE10BFD231206E"
                    },
                    {
                        "scene":  "LagunaSeca3122248920",
