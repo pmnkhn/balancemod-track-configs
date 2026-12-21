@@ -74,9 +74,9 @@
                    {
                        "scene":  "nordschleife3119184956",
                        "variant":  "GP",
-                       "version":  "1.0",
+                       "version":  "1.1",
                        "path":  "track_configs/nordschleife_GP.bm",
-                       "sha256":  "D706FF3AE2181F824100C9EB135140ED367F90E1C613139D3E4A90981DFA4B5D"
+                       "sha256":  "F3DA572F58634CBB3C03CF8052D1959CE2EC87E9E87E6DF71EB5484B9DFAF195"
                    },
                    {
                        "scene":  "Redbull3263964526",
