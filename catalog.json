@@ -65,14 +65,14 @@
                        "sha256":  "0BAC775713268FDD002A897C800013248033A2CA96F13D66E2B12E60663404FF"
                    },
                    {
-                       "scene":  "nordschleife3119184956",
+                       "scene":  "nordschleife3261046304",
                        "variant":  "Endurance",
                        "version":  "1.0",
                        "path":  "track_configs/nordschleife_Endurance.bm",
                        "sha256":  "F3199F1688C10CF84E6F462FD1BAF71CE46FAC71CBBCC2F7F4D5EA35C1B05B80"
                    },
                    {
-                       "scene":  "nordschleife3119184956",
+                       "scene":  "nordschleife3261046304",
                        "variant":  "GP",
                        "version":  "1.1",
                        "path":  "track_configs/nordschleife_GP.bm",
