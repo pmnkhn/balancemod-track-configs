@@ -67,16 +67,16 @@
                    {
                        "scene":  "nordschleife3261046304",
                        "variant":  "Endurance",
-                       "version":  "1.0",
+                       "version":  "1.1",
                        "path":  "track_configs/nordschleife_Endurance.bm",
-                       "sha256":  "F3199F1688C10CF84E6F462FD1BAF71CE46FAC71CBBCC2F7F4D5EA35C1B05B80"
+                       "sha256":  "D4B9F04B77332409F6DDBFF76F580B2A1205F494B4C6A20085D97EC3349FA5E9"
                    },
                    {
                        "scene":  "nordschleife3261046304",
                        "variant":  "GP",
-                       "version":  "1.1",
+                       "version":  "1.2",
                        "path":  "track_configs/nordschleife_GP.bm",
-                       "sha256":  "F3DA572F58634CBB3C03CF8052D1959CE2EC87E9E87E6DF71EB5484B9DFAF195"
+                       "sha256":  "3CBF4EBCF54284DC3C5A3CE1DC55D335AAEBF6251BC9CCE8EF196245BEE089E2"
                    },
                    {
                        "scene":  "Redbull3263964526",
